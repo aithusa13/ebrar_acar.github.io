@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Ebrar Acar</title>
+<meta name="description" content="Software engineering student. GitHub, LinkedIn, CV and projects.">
+<meta property="og:title" content="Ebrar Acar">
+<meta property="og:description" content="Software engineering student working on multi-agent UAV swarms and autonomous navigation. Projects and links.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aithusa13.github.io/ebrar_acar.github.io/projects.html">
+<meta property="og:image" content="https://aithusa13.github.io/ebrar_acar.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<canvas class="sky" id="sky" aria-hidden="true"></canvas>
+<main>
+  <nav class="nav mono" aria-label="Main">
+    <a class="brand logo" href="index.html" aria-label="Ebrar Acar, home">EBRAR ACAR</a>
+    <ul>
+      <li><a class="tab" href="index.html">About</a></li>
+      <li><a class="tab" aria-current="page" href="projects.html">Projects</a></li>
+      <li><a class="icon" href="https://github.com/aithusa13" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a></li>
+      <li><a class="icon" href="https://www.linkedin.com/in/ebrar-acar13" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 110-4.13 2.07 2.07 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+    </ul>
+  </nav>
+
+  <h1 class="page-title" id="proj">Projects</h1>
+  <p class="page-lead">Tap a card for details, code and media.</p>
+
+  <section class="dark" aria-labelledby="proj">
+    <div class="grid">
+
+    <article class="card" id="p1" tabindex="-1">
+      <span class="badge mono">Project 01</span>
+      <h3>UWB–VIO Fusion for Mars UAV Swarm Localization</h3>
+      <div class="meta mono">IAC 2026 · First author</div>
+      <p class="summary">Localization for a Mars UAV swarm: inter-vehicle UWB ranges are fused with each drone's VIO so the whole swarm stays on track over low-texture terrain.</p>
+      <button class="more mono" type="button" aria-haspopup="dialog">Click for more →</button>
+      <template class="detail">
+        <span class="badge mono">Project 01</span>
+        <h3>UWB–VIO Fusion for Mars UAV Swarm Localization</h3>
+        <div class="meta mono">IAC 2026 · First author</div>
+        <p>Inspired by Ingenuity's final flight, where VIO lost features over low-texture terrain. Inter-vehicle UWB ranges in a three-UAV swarm are fused with each vehicle's VIO in a joint EKF; an NIS gate rejects the drifting vehicle. Developed on ROS 1 with ArduPilot SITL, then ported to ROS 2 with PX4 SITL in Gazebo. On Mars-textured ground, localization error dropped 6–26× compared with single-vehicle VIO. VIO (OpenVINS) by co-author.</p>
+        <div class="chips mono">
+        <span class="chip">ROS 1</span><span class="chip">ROS 2</span><span class="chip">PX4 SITL</span><span class="chip">ArduPilot SITL</span>
+        <span class="chip">Gazebo</span><span class="chip">UWB</span><span class="chip">EKF</span><span class="chip">VIO</span>
+        </div>
+        <div class="gallery">
+          <figure><video class="media" src="assets/mars_flight.mp4" poster="assets/mars_flight_poster.jpg" muted loop playsinline preload="metadata" aria-label="Three x500 quadrotors flying in formation over Mars-textured terrain in Gazebo with PX4 SITL"></video><figcaption class="mono">Three UAVs over Mars-textured ground (Gazebo, PX4 SITL)</figcaption></figure>
+          <figure><img src="assets/iac_trajectory.jpg" alt="Trajectory plot: single-vehicle VIO drifts about 600 m away while the swarm EKF tracks ground truth" loading="lazy"><figcaption class="mono">Single VIO drifts; swarm EKF tracks ground truth</figcaption></figure>
+          <figure><img src="assets/iac_ate.jpg" alt="Bar chart of mean ATE per vehicle: swarm EKF is 9x, 6x and 26x lower than single-vehicle VIO" loading="lazy"><figcaption class="mono">Mean ATE per vehicle (log scale)</figcaption></figure>
+        </div>
+      </template>
+    </article>
+
+    <article class="card" id="p2" tabindex="-1">
+      <span class="badge mono">Project 02</span>
+      <h3>ROS-Based Swarm UAV: Mission Allocation &amp; Autonomous Coordination</h3>
+      <div class="meta mono">B.Sc. thesis</div>
+      <p class="summary">Mission software for a five-UAV swarm on ROS Noetic: carrier route planning, human tracking, area scanning and target handoff.</p>
+      <button class="more mono" type="button" aria-haspopup="dialog">Click for more →</button>
+      <template class="detail">
+        <span class="badge mono">Project 02</span>
+        <h3>ROS-Based Swarm UAV: Mission Allocation &amp; Autonomous Coordination</h3>
+        <div class="meta mono">B.Sc. thesis</div>
+        <p>Mission software for five UAVs (one carrier, four mini UAVs) on ROS Noetic. Brute-force route planning on the carrier in C++; MobileNet-SSD + SORT human tracking with uniform-color authorization, C++ PID control and LIDAR; area scan with safe payload drop; ArUco detection that hands coordinates to a kamikaze UAV with PID dive control (simulated). The human-tracking software was also flown on a real UAV with a Jetson. Formation control for the five-UAV swarm is complete; integrating it with the mission software is in progress.</p>
+        <div class="chips mono">
+        <span class="chip">ROS Noetic</span><span class="chip">C++</span><span class="chip">Python</span><span class="chip">OpenCV</span>
+        <span class="chip">MobileNet-SSD</span><span class="chip">SORT</span><span class="chip">PID</span><span class="chip">LIDAR</span>
+        </div>
+        <a href="https://github.com/aithusa13/swarm_uav">Code on GitHub →</a>
+      </template>
+    </article>
+
+    <article class="card" id="p3" tabindex="-1">
+      <span class="badge mono">Project 03</span>
+      <h3>Multi-Agent RL Traffic Signal Control Benchmark</h3>
+      <div class="meta mono">Internship project</div>
+      <p class="summary">Benchmark of coordinated multi-agent RL traffic signal controllers on a real 4×4 intersection network, across CityFlow and SUMO.</p>
+      <button class="more mono" type="button" aria-haspopup="dialog">Click for more →</button>
+      <template class="detail">
+        <span class="badge mono">Project 03</span>
+        <h3>Multi-Agent RL Traffic Signal Control Benchmark</h3>
+        <div class="meta mono">Internship project</div>
+        <p>Benchmarked coordinated agents (CoLight, MPLight) against Fixed-time and MaxPressure on a real 4×4 intersection network in LibSignal, across CityFlow and SUMO and two traffic distributions (homogeneous and heterogeneous vehicle mix). Found and fixed coordination-breaking bugs in the MPLight/CoLight implementations; ported DHLight from CityFlow to SUMO and integrated it into LibSignal.</p>
+        <div class="chips mono">
+        <span class="chip">MARL</span><span class="chip">LibSignal</span><span class="chip">CityFlow</span><span class="chip">SUMO</span><span class="chip">Python</span>
+        </div>
+      </template>
+    </article>
+
+    <article class="card" id="p4" tabindex="-1">
+      <span class="badge mono">Project 04</span>
+      <h3>rotAY — Hybrid Route Optimization for Lunar Rovers</h3>
+      <div class="meta mono">TUA Astro Hackathon · Team lead</div>
+      <p class="summary">Two-layer route planner for lunar rovers on NASA LRO elevation data, combining a genetic algorithm with real-time A* re-planning.</p>
+      <button class="more mono" type="button" aria-haspopup="dialog">Click for more →</button>
+      <template class="detail">
+        <span class="badge mono">Project 04</span>
+        <h3>rotAY — Hybrid Route Optimization for Lunar Rovers</h3>
+        <div class="meta mono">TUA Astro Hackathon · Team lead</div>
+        <p>Two-layer planner on NASA LRO elevation data (MoonPlanBench): a genetic algorithm for global waypoints, A* for real-time local re-planning. Profile-based cost function (Fast, Balanced, Safe) trading off distance, clearance and terrain roughness.</p>
+        <p class="callout">The Safe route is the longest (180.2 vs 154.0 for Fast) but keeps the most clearance and the lowest roughness (17.0° vs 19.2°).</p>
+        <div class="chips mono">
+        <span class="chip">Python</span><span class="chip">A*</span><span class="chip">Genetic Algorithm</span>
+        <span class="chip">NumPy</span><span class="chip">SciPy</span><span class="chip">scikit-image</span>
+        </div>
+        <a href="https://github.com/aithusa13/nexus_rota_optimizasyonu">Code on GitHub →</a>
+        <div class="gallery">
+          <figure><img src="assets/rotay_routes.jpg" alt="Lunar terrain map with three planned routes from start to goal: Fast, Safe and Balanced" loading="lazy"><figcaption class="mono">Fast, Safe and Balanced routes on the same terrain</figcaption></figure>
+          <figure><img src="assets/rotay_ga.jpg" alt="GA fitness converging over generations for each profile, with a table comparing route length, clearance and roughness" loading="lazy"><figcaption class="mono">GA convergence and route comparison per profile</figcaption></figure>
+        </div>
+      </template>
+    </article>
+
+    <article class="card" id="p5" tabindex="-1">
+      <span class="badge mono">Project 05</span>
+      <h3>IoT-Based Fully Autonomous UAV</h3>
+      <div class="meta mono">2025 Teknofest International UAV Competition</div>
+      <p class="summary">Autonomous route computation and payload drop for a UAV, with a cloud MQTT link between onboard Raspberry Pis and the ground station.</p>
+      <button class="more mono" type="button" aria-haspopup="dialog">Click for more →</button>
+      <template class="detail">
+        <span class="badge mono">Project 05</span>
+        <h3>IoT-Based Fully Autonomous UAV</h3>
+        <div class="meta mono">2025 Teknofest International UAV Competition</div>
+        <p>ROS-based autonomous route computation and payload-drop software in Python. Built a cloud MQTT network linking Raspberry Pis on different networks with the ground station computer.</p>
+        <div class="chips mono">
+        <span class="chip">ROS</span><span class="chip">Python</span><span class="chip">MQTT</span><span class="chip">Raspberry Pi</span>
+        </div>
+      </template>
+    </article>
+
+    <article class="card" id="p6" tabindex="-1">
+      <span class="badge mono">Project 06</span>
+      <h3>Turtlebot3 Cleaner</h3>
+      <p class="summary">QR-code-driven cleaning robot on ROS Noetic with SLAM mapping and autonomous navigation.</p>
+      <button class="more mono" type="button" aria-haspopup="dialog">Click for more →</button>
+      <template class="detail">
+        <span class="badge mono">Project 06</span>
+        <h3>Turtlebot3 Cleaner</h3>
+        <p>QR-code-driven cleaning robot on ROS Noetic in a simulated house. The house is mapped with SLAM (gmapping) in RViz; the robot then visits rooms in a user-defined order with move_base, reads each room's QR code with an OpenCV node to confirm where it is, and writes a room-by-room cleaning report when done. Modular custom launch files start the world, navigation and cleaner nodes.</p>
+        <div class="chips mono">
+        <span class="chip">ROS Noetic</span><span class="chip">OpenCV</span><span class="chip">SLAM</span><span class="chip">gmapping</span><span class="chip">move_base</span><span class="chip">Gazebo</span>
+        </div>
+        <a href="https://github.com/aithusa13/turtlebot3_cleaner">Code on GitHub →</a>
+        <div class="gallery">
+          <figure><video class="media" src="assets/turtlebot_demo.mp4" poster="assets/turtlebot_poster.jpg" muted loop playsinline preload="metadata" aria-label="Demo at 10x speed: Gazebo house world, RViz navigation and the robot's camera view"></video><figcaption class="mono">Full run at 10× speed</figcaption></figure>
+          <figure><img src="assets/turtlebot_map.png" alt="Occupancy grid map of the simulated house built with SLAM" loading="lazy"><figcaption class="mono">House map built with SLAM (gmapping)</figcaption></figure>
+          <figure><pre class="report mono">CLEANING REPORT
+---
+LIVINGROOM: SUCCESS
+BEDROOM: SUCCESS
+KITCHEN: SUCCESS
+CORRIDOR: SUCCESS
+GUESTROOM: SUCCESS</pre><figcaption class="mono">Report generated after a full run</figcaption></figure>
+        </div>
+      </template>
+    </article>
+    </div>
+  </section>
+
+  <dialog class="modal" id="modal" aria-label="Project details">
+    <button class="close mono" type="button" aria-label="Close">✕</button>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="zoom" id="zoom" role="button" tabindex="0" aria-label="Close enlarged view"></div>
+  </dialog>
+
+</main>
+<script src="assets/sky.js"></script>
+<script src="assets/projects.js"></script>
+</body>
+</html>
